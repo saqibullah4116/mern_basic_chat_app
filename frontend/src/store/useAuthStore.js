@@ -10,6 +10,7 @@ export const useAuthStore = create((set) => ({
   isLogingOut: false,
   isCheckingAuth: true,
   isUpdatingProfile: false,
+  onlineUsers: [],
 
   checkAuth: async () => {
     try {
@@ -75,7 +76,7 @@ export const useAuthStore = create((set) => ({
     } catch (error) {
       toast.error(
         error?.response?.data.message ||
-          "Something went wrong during updating the profile"
+        "Something went wrong during updating the profile"
       );
     } finally {
       set({ isUpdatingProfile: false });

@@ -43,11 +43,11 @@ const ProfilePage = () => {
         {/* Avatar */}
         <div className="relative mb-4">
           <div className="avatar ">
-            <div className="ring-primary bg-primary w-28 rounded-full ring-2 ring-offset-2 overflow-hidden">
+            <div className="ring-primary w-28 rounded-full ring-2 ring-offset-2 overflow-hidden">
               <img
                 src={
                   formData.profilePic ||
-                  "https://img.daisyui.com/images/profile/demo/spiderperson@192.webp"
+                  "/avatar.png"
                 }
                 alt="profile"
               />
